@@ -1,0 +1,13 @@
+# Every change is requested from the maintainer for review.
+* @rjach
+
+# Tenant isolation, sessions, sending and tokens: the most sensitive code.
+/packages/db/ @rjach
+/packages/integrations/ @rjach
+/apps/api/src/platform/ @rjach
+/packages/shared/src/permissions.ts @rjach
+
+# Repository governance.
+/.github/ @rjach
+/LICENSE.md @rjach
+/.claude/ @rjach
