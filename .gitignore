@@ -1,0 +1,12 @@
+# rstack files that stay local. Meeting notes name people and can carry confidential talk.
+.rstack/decisions.tsv
+.rstack/verify/
+.rstack/artifacts/
+.rstack/qa/*/evidence/
+.rstack/standups/
+.rstack/meetings/
+
+.env
+.env.*
+.DS_Store
+node_modules/
