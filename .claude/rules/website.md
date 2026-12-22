@@ -31,7 +31,7 @@ paths:
 - No fake logos, no fake testimonials, no invented numbers. A customer logo needs written permission. A number needs a source we can show.
 - No section is better than a made-up one. Leave "trusted by" out until it is true.
 - Follow `claims-and-wording.md`. No promise of meetings, replies, revenue or deliverability.
-- Comparison pages (R2) state only what we can cite, with the date checked.
+- Comparison pages (R5) state only what we can cite, with the date checked.
 - Pricing on the site matches the billing code. One source of plan data.
 
 ## SEO basics

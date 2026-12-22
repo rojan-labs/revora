@@ -21,7 +21,7 @@ Gathered 21 December 2026 from public pages. Confidence tags: [H] primary or aud
 | Signal tools | Trigify, Valley, Unify, Salesmotion ($85 a month), Coldreach ($899 a month), Common Room ($2,500 a month, bought by Zoom in July 2026) [L] | Crowded. Signals alone are a feature |
 | New CRMs | Lightfield ($47M), Dreamteam ($53M), Attio ($52M), Day AI ($20M), Aurasell ($30M seed) [M] | Well funded and aimed upmarket |
 | Incumbents | HubSpot charges about $1 per qualified lead from its prospecting agent. Intercom prices its sales agent by outcome [M] | Pricing by result is arriving. About 4 percent of agent companies do it [L] |
-| Plumbing | Unipile for LinkedIn and mail through one API, from about 49 euros a month for 10 accounts [L]. Its LinkedIn access works through LinkedIn's private interface, which carries account risk [L] | Useful in Release 2, behind an interface |
+| Plumbing | Unipile for LinkedIn and mail through one API, from about 49 euros a month for 10 accounts [L]. Its LinkedIn access works through LinkedIn's private interface, which carries account risk [L] | Useful in Release 5, behind an interface |
 
 ## Conditions we build under
 

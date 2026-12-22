@@ -10,13 +10,13 @@ stage: idea
 best-fit customer: UNPROVEN. Founders and small sales teams, 1 to 20 people selling, at B2B software companies and service firms. From market research, no customer has confirmed it.
 competitive alternatives: a stack of Apollo or Clay, Gojiberry at $99/mo, Instantly or Smartlead, a shared inbox, Calendly and HubSpot; Explee at about $0.03 per email; a lead-gen agency on a retainer; hiring a first SDR; referrals and doing nothing
 value metric: UNPROVEN. Starting guess is the workspace per month plus usage, with meetings held as the number we report.
-constraints: two founders, both full-time, both build and sell. Neither has run outbound for real, only tried the tools. Runway not yet stated. Stack fixed by the founders on 2026-12-21: Turborepo, Next.js, TanStack, Node, tRPC, Prisma, MongoDB, BullMQ. Three releases: 80 percent of the OS, the complete OS, polish only. LinkedIn bans automation in its user agreement and briefly banned Artisan in January 2026. Gmail and Microsoft reject bulk mail that fails their sender rules.
+constraints: two founders, both full-time, both build and sell. Neither has run outbound for real, only tried the tools. Runway not yet stated. Stack fixed by the founders on 2026-12-21: Turborepo, Next.js, TanStack, Node, tRPC, Prisma, MongoDB, BullMQ. Six releases: 75 percent of the OS by the end of Release 3, the complete OS by Release 5, polish only in Release 6. LinkedIn bans automation in its user agreement and briefly banned Artisan in January 2026. Gmail and Microsoft reject bulk mail that fails their sender rules.
 surfaces: none yet. Planned: app (apps/app), website (apps/website), API (apps/api), workers (apps/worker). See docs/03-architecture-and-stack.md.
 analytics: none yet
 payments: none yet. Provider is open question 5.
 content skills: tweet-create, linkedin-create, reddit-content-pack, launch-content-pack, daily-content-pack
 weekly review day: Monday
-interview cadence: none. Founders dropped discovery on 2026-12-21. Talk to every invited workspace from week 10 of Release 1.
+interview cadence: none. Founders dropped discovery on 2026-12-21. Talk to every invited workspace from 29 March 2027, the start of outside invitations in Release 2.
 
 ## Engineering
 

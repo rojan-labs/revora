@@ -4,9 +4,9 @@ An operating system for sales. A workspace says who it sells to. Revora finds co
 
 ## Current phase: FOUNDATION NOT STARTED
 
-The plans are written and no code exists. The founders say when to start `.rstack/plans/foundation.md`. After it, Release 1 follows `.rstack/plans/release-1.md`. Build only what the current plan and the matching rows of `docs/02-product-map.md` list. Release 2 and 3 work waits for the founders.
+The plans are written and no code exists. The founders say when to start `.rstack/plans/release-1.md`, which begins with the foundation. Build only what the current plan and the matching rows of `docs/02-product-map.md` list. Work from a later release waits for the founders.
 
-Three releases. Release 1 ships about 80 percent of the OS. Release 2 completes it. Release 3 adds no features and polishes everything.
+Six releases. Releases 1 to 3 ship 61 of the 81 rows of the product map, which is 75 percent of the OS. Releases 4 and 5 ship the other 20 rows and complete the map. Release 6 adds no features and polishes everything. Each release ends with a full end-to-end browser walk.
 
 ## Stack
 

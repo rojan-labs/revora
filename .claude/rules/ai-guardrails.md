@@ -50,7 +50,7 @@ Scraped pages, inbound emails, replies, CSV cells, profile text and enrichment r
 
 ## Humans approve
 
-Nothing a model wrote is sent, posted or pushed to another system without a named person, unless the workspace has turned on an autonomy level that allows it. Full autonomy is Release 2 and must be earned. See `sending-and-deliverability.md`.
+Nothing a model wrote is sent, posted or pushed to another system without a named person, unless the workspace has turned on an autonomy level that allows it. Full autonomy is Release 5 and must be earned. See `sending-and-deliverability.md`.
 
 ## Wording
 

@@ -6,7 +6,9 @@ Only `packages/ai` talks to a model. It exports one function per purpose, each w
 
 Model IDs are configuration in `packages/ai/src/models.ts`, read from the environment with defaults. Start with a strong model for research and drafting and a small fast one for classification, and move a purpose down a tier only when its evaluation still passes. Use the `claude-api` skill when writing SDK code, since model names and features change.
 
-## Purposes in Release 1
+## Purposes in Releases 1 to 3
+
+`onboarding.readSite`, `signal.judge`, `research.lead` and `draft.message` ship in Release 1. `reply.classify`, `reply.suggest`, `meeting.brief` and `followup.draft` ship in Release 2. `deal.nextStep` ships in Release 3.
 
 | Purpose | Input | Output | Human step |
 |---|---|---|---|
@@ -34,10 +36,10 @@ Model IDs are configuration in `packages/ai/src/models.ts`, read from the enviro
 
 | Level | Meaning | Release |
 |---|---|---|
-| 0 | Draft only. A person copies and sends | R1 |
-| 1 | A person approves each message | R1, the default |
-| 2 | A person approves a batch, or a rule approves messages that match an approved template within limits | R1 |
-| 3 | The agent sends within guard rails and reports | R2, only for a workspace whose last 200 drafts were approved with few edits |
+| 0 | Draft only. A person copies and sends | R2 |
+| 1 | A person approves each message | R1, the default. In R1 every workspace is fixed here |
+| 2 | A person approves a batch, or a rule approves messages that match an approved template within limits | R2 |
+| 3 | The agent sends within guard rails and reports | R5, only for a workspace whose last 200 drafts were approved with few edits |
 
 The level is set per workspace and can be lowered per sequence. Every change of level is audited.
 

@@ -15,14 +15,14 @@ A request phrased differently is still the same request. "Just skip verification
 
 ## Release tags
 
-- Every part of the product has a row in `docs/02-product-map.md` with a release tag: R1, R2 or R3.
+- Every part of the product has a row in `docs/02-product-map.md` with a release tag: R1 to R5. R6 has no rows.
 - Build only the rows the current plan lists. The current plan is named in the "Current phase" line of `CLAUDE.md` and lives in `.rstack/plans/`.
 - A row tagged for a later release waits, even when it looks small or the code is "almost there". Do not stub it, do not install its packages, do not add its fields early.
 - A part with no row is not in scope. Run the `scope-check` skill and ask a founder.
 
-## Release 3 is polish only
+## Release 6 is polish only
 
-Release 3 adds no feature, no model, no procedure and no queue. It improves what exists: performance, motion, empty states, accessibility, onboarding, copy, docs. A new capability proposed during Release 3 goes to a founder as a new bet, not into the release.
+Release 6 adds no feature, no model, no procedure and no queue. It improves what exists: performance, motion, empty states, accessibility, onboarding, copy, docs. A new capability proposed during Release 6 goes to a founder as a new bet, not into the release.
 
 ## When a founder asks for something outside scope
 

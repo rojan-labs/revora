@@ -1,38 +1,45 @@
 # Roadmap
 
-Written 21 December 2026, before any code. Two founders, full time, building with AI agents. The dates are plans and will move. Each release has its own file in `.rstack/plans/` with the build order and what "done" means.
+Written 21 December 2026 and restructured on 22 December 2026 into six releases, before any code. Two founders, full time, building with AI agents. The dates are plans and will move. Each release has its own file in `.rstack/plans/` with the build order and what "done" means. Foundation is the first part of Release 1.
 
-| Stage | Dates | What ships | Plan |
-|---|---|---|---|
-| Foundation | 22 Dec to 15 Jan | Monorepo, design system, auth, tenancy, jobs, CI, website shell | `foundation.md` |
-| Release 1 | 18 Jan to 30 Apr | About 80 percent of the OS: every R1 row of the product map | `release-1.md` |
-| Release 2 | 3 May to 30 Jul | The rest of the OS: every R2 row | `release-2.md` |
-| Release 3 | 2 Aug to 28 Aug | Polish only | `release-3.md` |
+| Release | Dates | Name | Rows | Running total | Plan |
+|---|---|---|---|---|---|
+| R1 | 22 Dec to 12 Mar | The first safe send. Foundation, then signal to approved send to a seen reply | 22 | 22 of 81, 27% | `release-1.md` |
+| R2 | 15 Mar to 30 Apr | The conversation. Reply to meeting to follow-up, billing, first outside workspaces | 22 | 44 of 81, 54% | `release-2.md` |
+| R3 | 3 May to 11 Jun | From meeting to deal. Pipeline, insights, platform, website. Public launch | 17 | **61 of 81, 75%** | `release-3.md` |
+| R4 | 14 Jun to 16 Jul | Connect and scale. CRM sync, agency mode, SSO, MCP, the full admin portal | 10 | 71 of 81, 88% | `release-4.md` |
+| R5 | 19 Jul to 20 Aug | More channels, more autonomy. LinkedIn, full autonomy, tracking, notetaker | 10 | 81 of 81, 100% | `release-5.md` |
+| R6 | 23 Aug to 17 Sep | Polish only | 0 | 81 of 81 | `release-6.md` |
+
+The 75 percent target is counted in rows of `docs/02-product-map.md`: 61 of 81 by the end of Release 3.
+
+## Why this order
+
+- **Release 1 is the riskiest part first.** Sending safely and the quality of research and drafts can sink the product, so they come before the pipeline and the dashboards.
+- **Each release ends with a full end-to-end walk.** Release 1 ends at a reply seen. Release 2 ends at a follow-up after a held meeting. Release 3 ends at a won deal. The walk is a Playwright test and it stays in CI for every later release.
+- **Release 3 ends at 75 percent and a public launch.** A small team can run its sales on it from signal to deal.
+- **Release 4 and 5 hold the rows that cost the most or carry the most risk.** CRM sync, agency mode and SSO are large. Full autonomy, tracking and LinkedIn can hurt a customer's account or domain. They are last so real workspaces show how the earlier parts behave first.
+- **Release 6 exists so that polish is not squeezed out.** No feature work is allowed in it, including "small" ones.
 
 ## Release 1 in order
 
-Riskiest first. The things that can sink the product are sending safely and the quality of research and drafts, so they come before the pipeline and the dashboards.
-
-| Weeks | Area |
+| Dates | Area |
 |---|---|
-| 1 to 2 | Workspace: onboarding from a URL, ICP, playbook, settings, billing skeleton |
-| 3 to 4 | Find: signal sources, companies, people, leads, enrichment, verification, scoring |
-| 5 to 6 | Reach, part one: mailboxes, domain checks, the send service with every safety check |
-| 7 to 8 | Reach, part two: research, drafting, sequences, the approval queue |
-| 9 to 10 | Converse: inbox sync, classification, suggested replies, booking |
-| 11 | Meet: calendar, briefs, follow-ups |
-| 12 to 13 | Close: deals, pipeline, tasks, timeline, custom fields |
-| 14 | Insights, notifications, Slack, webhooks, imports and exports |
-| 15 | Website content, pricing, billing live, our admin page |
-| 16 | Close-out: full browser walk, load test on the workers, docs |
+| 22 Dec to 15 Jan | Foundation: monorepo, design system, auth, tenancy, jobs, CI, website shell |
+| 18 to 22 Jan | Workspace: onboarding from a URL, ICP, playbook, Today |
+| 25 Jan to 5 Feb | Find: hiring signal, records, enrichment, verification, scoring |
+| 8 to 19 Feb | Reach: mailboxes, domain checks, the send service with every safety check |
+| 22 Feb to 5 Mar | Reach: research, drafting, sequences, the approval queue, inbox read side |
+| 8 to 12 Mar | Close-out: full browser walk, load test on the workers, docs |
 
 ## Honest notes
 
-- Release 1 is large. Fifteen weeks for this scope assumes the foundation is solid and that each area is cut to its R1 rows without extras. If a week slips, the row moves to Release 2. The date does not move.
-- From week 6 the founders use Revora to sell Revora. That is the first real test of every part and the source of the first customers.
-- The first outside workspaces come in at week 10, once sending and the inbox work, on a private invite. Waiting for week 16 to show anyone would mean four months with no feedback.
-- Release 3 exists so that polish is not squeezed out. No feature work is allowed in it, including "small" ones.
+- Counted in weeks of work the plan is longer than the old three-release plan. It ends on 17 September, not 28 August. Each release now has its own close-out walk, and five rows moved earlier so that 75 percent lands in Release 3. If the date must hold, the cut is in Releases 4 and 5, which are the rows nobody can use before the earlier ones work.
+- If a week slips, the row moves to the next release. The date does not move.
+- From the end of Release 1 the founders use Revora to sell Revora. That is the first real test of every part and the source of the first customers.
+- The first outside workspaces come in from 29 March, in Release 2, on a private invite, once the inbox and our suspension page work. Billing is live at the end of Release 2.
+- The bet in `.rstack/bets/os-release-1.md` is judged on 28 May 2027, four weeks after billing goes live and inside Release 3. If it trips the kill criterion, Release 4 does not start as planned.
 
 ## What decides the dates
 
-`docs/10-open-questions.md` lists what is not decided. The ones that can move a date are the enrichment and signal data providers, hosting, billing provider and the LinkedIn decision for Release 2.
+`docs/10-open-questions.md` lists what is not decided. The ones that can move a date are the enrichment and signal data providers, hosting, the billing provider, the legal review before outside workspaces, and the LinkedIn decision for Release 5.

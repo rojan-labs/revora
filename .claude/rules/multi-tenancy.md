@@ -24,7 +24,7 @@ One workspace must never see another's data. We hold mailboxes, contact lists an
 9. **Cache keys, rate-limit keys, lock keys and queue job IDs include the workspace.** In the app, the query cache is cleared on sign-out and on workspace switch.
 10. **Never put two workspaces' data in one model call, export, search index, email or notification.**
 11. **Suppression is per workspace** unless the person asked us, Revora, to stop all contact. That global list is the one cross-workspace read, and it lives behind a reviewed helper.
-12. **Agency mode (R2) is separate workspaces under one login.** It is never one workspace with a client column.
+12. **Agency mode (R4) is separate workspaces under one login.** It is never one workspace with a client column.
 13. **Our admin path is separate.** It may read account, billing and usage data across workspaces and no contacts, messages or deals.
 
 ## Never do this

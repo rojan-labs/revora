@@ -33,12 +33,12 @@ A failed check does not throw the message away. It records the reason on the mes
 
 ## Tracking
 
-Open and click tracking is off by default and is Release 2. It hurts delivery. Do not add a pixel or a link rewrite early.
+Open and click tracking is off by default and is Release 5. It hurts delivery. Do not add a pixel or a link rewrite early.
 
 ## LinkedIn
 
-- In Release 1 a LinkedIn step is a manual task. Revora drafts the note. The person opens LinkedIn and sends it themselves. We do not log in, click or send for them.
-- Never automate a person's LinkedIn account without their explicit connection and a founder decision on the account risk. That is a never-build line. When it arrives in Release 2 it sits behind a provider interface with its own limits and its own threat model.
+- From Release 2 a LinkedIn step is a manual task. Revora drafts the note. The person opens LinkedIn and sends it themselves. We do not log in, click or send for them.
+- Never automate a person's LinkedIn account without their explicit connection and a founder decision on the account risk. That is a never-build line. When it arrives in Release 5 it sits behind a provider interface with its own limits and its own threat model.
 
 ## Wording
 

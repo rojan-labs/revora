@@ -16,7 +16,7 @@ How AI agents are set up to work on Revora. This folder is strict on purpose: th
 
 | Rule | Covers |
 |---|---|
-| `product-scope.md` | The never-build list, release tags, Release 3 is polish only |
+| `product-scope.md` | The never-build list, release tags, Release 6 is polish only |
 | `multi-tenancy.md` | How workspace isolation works here and what must never be done |
 | `security.md` | The request pipeline, procedure types, sessions, OAuth tokens, webhooks, secrets, rate limits |
 | `personal-data.md` | Classification, logging, test data, retention, deletion, permanent suppression |

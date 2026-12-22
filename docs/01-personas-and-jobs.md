@@ -35,7 +35,7 @@ Owns the number for a team of 3 to 20.
 | Protect the domain | Hopes nobody burns it | Mailbox health, caps and warm-up limits enforced |
 | Control what is said | Reviews templates in a doc | Playbooks and approval rules |
 
-## The agency operator (Release 2)
+## The agency operator (Release 4)
 
 Runs outbound for 5 to 50 clients. Needs one login, many workspaces, shared templates and reports that go to clients.
 

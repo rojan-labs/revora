@@ -24,8 +24,8 @@ Trace every path by which a message could leave, and for each answer:
 8. **Bounces and complaints:** hard bounce suppresses, complaint suppresses and stops the sequence, thresholds pause the mailbox, nothing in code resumes it.
 9. **Replies:** does any reply stop the sequence before the next step is considered, including a reply that arrives while the next step is already queued?
 10. **Unsubscribe:** a working link and list-unsubscribe headers on every message, one click, no login, honoured at once.
-11. **Content:** nothing that adds tracking pixels or rewrites links before Release 2. No draft that promises results.
-12. **LinkedIn:** a manual task in Release 1. Anything that logs in, clicks or sends for a person is a critical finding.
+11. **Content:** nothing that adds tracking pixels or rewrites links before Release 5. No draft that promises results.
+12. **LinkedIn:** a manual task until Release 5. Anything that logs in, clicks or sends for a person is a critical finding.
 13. **Tests:** does each check have a test that proves the refusal, and is there a test that a sent message is never sent again?
 
 Then imagine the worst afternoon: Redis restarts mid-run, the provider returns errors for an hour, and a customer imports a list of 5,000 old addresses. Say what the code does.
