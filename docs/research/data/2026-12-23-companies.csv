@@ -1,0 +1,96 @@
+company,domain_linked_in_posts,strongest_signal,review_first,sales_posts_open,distinct_sales_titles,sales_posts_last_90_days,all_posts_open,newest_sales_post,tools_named,employee_count,job_board,source,collected_at
+Gumloop,gumloop.com,founding_sales_role,yes,2,2,2,9,2026-12-22,Salesforce,unknown,https://jobs.ashbyhq.com/gumloop,Ashby public job postings API,2026-12-23T16:11:02Z
+Kimchi,unknown,founding_sales_role,yes,4,4,4,12,2026-12-21,none named,unknown,https://job-boards.greenhouse.io/kimchi,Greenhouse Job Board API,2026-12-23T16:05:53Z
+Flowhub,unknown,founding_sales_role,yes,9,9,9,10,2026-12-17,Gong; Outreach; Salesforce,unknown,https://jobs.ashbyhq.com/flowhub,Ashby public job postings API,2026-12-23T16:06:58Z
+HIVE,unknown,founding_sales_role,yes,1,1,1,12,2026-12-15,none named,unknown,https://jobs.ashbyhq.com/hive-autonomy,Ashby public job postings API,2026-12-23T16:14:09Z
+Netic,unknown,founding_sales_role,yes,6,6,4,28,2026-12-15,Gong; Salesforce,unknown,https://jobs.ashbyhq.com/netic,Ashby public job postings API,2026-12-23T16:08:12Z
+Epochal,unknown,founding_sales_role,yes,1,1,1,4,2026-12-14,none named,unknown,https://jobs.ashbyhq.com/epochal,Ashby public job postings API,2026-12-23T16:07:31Z
+Inferact,unknown,founding_sales_role,yes,1,1,1,38,2026-12-08,none named,unknown,https://jobs.ashbyhq.com/inferact,Ashby public job postings API,2026-12-23T16:10:41Z
+Sentis,unknown,founding_sales_role,yes,1,1,1,2,2026-12-06,none named,unknown,https://jobs.ashbyhq.com/sentis,Ashby public job postings API,2026-12-23T16:11:35Z
+Trajectory,unknown,founding_sales_role,yes,2,2,2,14,2026-11-29,none named,unknown,https://jobs.ashbyhq.com/trajectory,Ashby public job postings API,2026-12-23T16:07:00Z
+TypeSafe AI,unknown,founding_sales_role,yes,1,1,1,19,2026-11-26,none named,unknown,https://jobs.ashbyhq.com/typesafe-ai,Ashby public job postings API,2026-12-23T16:12:56Z
+Freckle,unknown,founding_sales_role,yes,1,1,1,1,2026-11-25,Apollo; Clay,unknown,https://jobs.ashbyhq.com/freckle,Ashby public job postings API,2026-12-23T16:07:36Z
+Valius Sciences,unknown,founding_sales_role,yes,1,1,1,4,2026-11-25,none named,unknown,https://jobs.ashbyhq.com/valiussciences,Ashby public job postings API,2026-12-23T16:13:09Z
+Cracken,unknown,founding_sales_role,yes,2,2,1,7,2026-11-24,none named,unknown,https://jobs.ashbyhq.com/crackenagi,Ashby public job postings API,2026-12-23T16:13:28Z
+Condukt,condukt.co,founding_sales_role,yes,4,4,3,12,2026-11-23,none named,unknown,https://jobs.ashbyhq.com/condukt,Ashby public job postings API,2026-12-23T16:13:54Z
+Tinfoil,tinfoil.sh,founding_sales_role,yes,1,1,1,3,2026-11-23,none named,unknown,https://job-boards.greenhouse.io/tinfoil,Greenhouse Job Board API,2026-12-23T16:05:40Z
+Sim,unknown,founding_sales_role,yes,3,3,2,6,2026-11-09,none named,unknown,https://jobs.ashbyhq.com/sim,Ashby public job postings API,2026-12-23T16:12:51Z
+Haast,unknown,founding_sales_role,yes,2,2,2,3,2026-11-04,HubSpot; LinkedIn Sales Navigator; Salesforce,unknown,https://jobs.ashbyhq.com/Haast,Ashby public job postings API,2026-12-23T16:08:22Z
+Magic,unknown,founding_sales_role,yes,2,2,2,9,2026-11-04,Clay,unknown,https://jobs.ashbyhq.com/magic,Ashby public job postings API,2026-12-23T16:11:14Z
+Apollo Research,apolloresearch.ai,founding_sales_role,yes,1,1,1,8,2026-10-23,none named,unknown,https://jobs.lever.co/apolloresearch,Lever Postings API,2026-12-23T16:06:13Z
+Bunkerhill Health,unknown,founding_sales_role,yes,1,1,1,7,2026-10-20,none named,unknown,https://jobs.ashbyhq.com/bunkerhillhealth,Ashby public job postings API,2026-12-23T16:11:33Z
+Clueso,unknown,founding_sales_role,yes,1,1,1,3,2026-10-13,HubSpot,unknown,https://jobs.ashbyhq.com/clueso,Ashby public job postings API,2026-12-23T16:13:13Z
+Sola,unknown,founding_sales_role,yes,1,1,1,10,2026-10-13,none named,unknown,https://jobs.ashbyhq.com/sola,Ashby public job postings API,2026-12-23T16:06:56Z
+StackOne,unknown,founding_sales_role,yes,3,3,1,6,2026-10-01,none named,unknown,https://jobs.ashbyhq.com/stackone,Ashby public job postings API,2026-12-23T16:07:39Z
+Augment,unknown,sales_leader,yes,8,8,7,19,2026-12-21,Clay; Gong; HubSpot; LinkedIn Sales Navigator,unknown,https://jobs.ashbyhq.com/go-augment,Ashby public job postings API,2026-12-23T16:15:22Z
+Wordsmith AI,unknown,sales_leader,yes,11,9,11,30,2026-12-18,Salesforce,unknown,https://jobs.ashbyhq.com/wordsmith,Ashby public job postings API,2026-12-23T16:12:37Z
+Peec AI,unknown,sales_leader,yes,10,8,8,37,2026-12-17,Apollo; Clay; Gong; HubSpot; lemlist,unknown,https://jobs.ashbyhq.com/peec,Ashby public job postings API,2026-12-23T16:09:24Z
+Ryft Pay,unknown,sales_leader,yes,5,4,5,10,2026-12-16,Clay; HubSpot,unknown,https://jobs.ashbyhq.com/ryftpay,Ashby public job postings API,2026-12-23T16:14:15Z
+Afresh,unknown,sales_leader,yes,2,2,1,12,2026-12-14,none named,unknown,https://job-boards.greenhouse.io/afresh,Greenhouse Job Board API,2026-12-23T16:06:09Z
+vivenu,vivenu.com,sales_leader,yes,11,10,6,29,2026-12-10,Salesforce,unknown,https://jobs.lever.co/vivenu,Lever Postings API,2026-12-23T16:06:27Z
+OpenRouter,unknown,sales_leader,yes,4,4,1,29,2026-12-08,Salesforce,unknown,https://jobs.ashbyhq.com/openrouter,Ashby public job postings API,2026-12-23T16:15:19Z
+Roadrunner,unknown,sales_leader,yes,3,3,1,16,2026-11-30,Salesforce; ZoomInfo,unknown,https://jobs.ashbyhq.com/Roadrunner,Ashby public job postings API,2026-12-23T16:09:06Z
+Valiantys,valiantys.com,sales_leader,yes,3,3,3,18,2026-11-23,Gong; HubSpot; LinkedIn Sales Navigator; Salesforce; ZoomInfo,unknown,https://jobs.lever.co/valiantys,Lever Postings API,2026-12-23T16:07:06Z
+Simple AI,unknown,sales_leader,yes,3,3,3,9,2026-11-12,Apollo; HubSpot; Outreach; Salesforce,unknown,https://jobs.ashbyhq.com/simple-ai,Ashby public job postings API,2026-12-23T16:09:33Z
+Neuron7,neuron7.ai,sales_leader,yes,2,2,2,20,2026-11-06,Salesforce,unknown,https://jobs.lever.co/neuron7,Lever Postings API,2026-12-23T16:06:34Z
+Browserbase,unknown,sales_leader,yes,7,7,7,15,2026-11-03,Clay; HubSpot; Salesforce,unknown,https://job-boards.greenhouse.io/browserbaseinc,Greenhouse Job Board API,2026-12-23T16:06:05Z
+Rivia,rivia.com,sales_leader,yes,2,2,1,7,2026-11-02,none named,unknown,https://jobs.ashbyhq.com/rivia,Ashby public job postings API,2026-12-23T16:08:47Z
+Nebuly,unknown,sales_leader,yes,5,5,1,18,2026-10-28,none named,unknown,https://jobs.ashbyhq.com/nebuly,Ashby public job postings API,2026-12-23T16:12:41Z
+Sprinto,sprinto.com,sales_development,yes,6,6,3,30,2026-12-23,none named,unknown,https://jobs.lever.co/Sprinto,Lever Postings API,2026-12-23T16:06:06Z
+Stuut,stuut.ai,sales_development,yes,6,6,6,26,2026-12-23,HubSpot; ZoomInfo,unknown,https://jobs.ashbyhq.com/stuut-ai,Ashby public job postings API,2026-12-23T16:12:33Z
+Blee,unknown,sales_development,yes,2,2,1,8,2026-12-22,none named,unknown,https://jobs.ashbyhq.com/Blee,Ashby public job postings API,2026-12-23T16:13:26Z
+Gushwork,gushwork.ai,sales_development,yes,6,6,2,10,2026-12-21,Apollo; HubSpot; LinkedIn Sales Navigator; Outreach; Salesforce,unknown,https://jobs.lever.co/gushwork,Lever Postings API,2026-12-23T16:06:30Z
+Matia,unknown,sales_development,yes,3,3,3,11,2026-12-16,Apollo; Clay; HubSpot,unknown,https://jobs.ashbyhq.com/matia,Ashby public job postings API,2026-12-23T16:14:47Z
+Topsort,unknown,sales_development,yes,6,1,6,30,2026-12-16,HubSpot; LinkedIn Sales Navigator,unknown,https://job-boards.greenhouse.io/topsort,Greenhouse Job Board API,2026-12-23T16:06:07Z
+Valerie Health,unknown,sales_development,yes,5,5,4,16,2026-12-08,HubSpot; Salesforce,unknown,https://jobs.ashbyhq.com/valeriehealth,Ashby public job postings API,2026-12-23T16:11:16Z
+Avoca,unknown,sales_development,yes,3,2,3,8,2026-12-02,none named,unknown,https://jobs.ashbyhq.com/avoca,Ashby public job postings API,2026-12-23T16:11:10Z
+Quanta,unknown,sales_development,yes,2,2,1,6,2026-11-14,none named,unknown,https://jobs.ashbyhq.com/quanta,Ashby public job postings API,2026-12-23T16:13:07Z
+The Mobile-First Company,unknown,sales_development,yes,2,2,1,9,2026-11-02,Attio; HubSpot; Salesforce,unknown,https://jobs.ashbyhq.com/mobilefirst,Ashby public job postings API,2026-12-23T16:07:51Z
+Clera,unknown,founding_sales_role,no,47,32,44,310,2026-12-23,Apollo; Clay; Gong; HubSpot; Instantly; Salesforce,unknown,https://jobs.ashbyhq.com/Clera,Ashby public job postings API,2026-12-23T16:05:46Z
+Omnea,omnea.co,founding_sales_role,no,24,19,20,72,2026-12-21,none named,unknown,https://jobs.ashbyhq.com/Omnea,Ashby public job postings API,2026-12-23T16:14:02Z
+Nooks,nooks.ai,founding_sales_role,no,16,15,7,61,2026-12-01,none named,unknown,https://jobs.ashbyhq.com/nooks,Ashby public job postings API,2026-12-23T16:07:12Z
+Bigblue,unknown,founding_sales_role,no,6,6,0,30,2026-09-18,HubSpot; Salesforce,unknown,https://jobs.lever.co/bigblue,Lever Postings API,2026-12-23T16:06:21Z
+Fig AI,unknown,founding_sales_role,no,1,1,0,3,2026-09-08,none named,unknown,https://jobs.ashbyhq.com/growfig,Ashby public job postings API,2026-12-23T16:07:34Z
+Weave,unknown,founding_sales_role,no,3,3,0,10,2026-09-03,Clay; HubSpot; lemlist,unknown,https://jobs.ashbyhq.com/weave-os,Ashby public job postings API,2026-12-23T16:05:57Z
+Reflow,unknown,founding_sales_role,no,2,2,0,15,2026-08-26,none named,unknown,https://jobs.ashbyhq.com/reflow,Ashby public job postings API,2026-12-23T16:08:32Z
+Meticulous,meticulous.ai,founding_sales_role,no,1,1,0,6,2026-08-14,none named,unknown,https://jobs.ashbyhq.com/meticulous,Ashby public job postings API,2026-12-23T16:13:31Z
+Extend,extend.app,founding_sales_role,no,2,2,0,5,2026-08-03,none named,unknown,https://jobs.ashbyhq.com/extend,Ashby public job postings API,2026-12-23T16:15:25Z
+Passionfroot,passionfroot.me,founding_sales_role,no,1,1,0,6,2026-07-20,none named,unknown,https://jobs.ashbyhq.com/passionfroot,Ashby public job postings API,2026-12-23T16:09:00Z
+CGS,unknown,founding_sales_role,no,1,1,0,1,2026-07-14,Gong; Outreach; Salesforce; Salesloft,unknown,https://job-boards.greenhouse.io/computergeneratedsolutions,Greenhouse Job Board API,2026-12-23T16:05:36Z
+Dealops,unknown,founding_sales_role,no,2,2,0,4,2026-07-14,none named,unknown,https://jobs.ashbyhq.com/dealops,Ashby public job postings API,2026-12-23T16:08:20Z
+CueBox,unknown,founding_sales_role,no,1,1,0,2,2026-05-10,HubSpot,unknown,https://job-boards.greenhouse.io/applytocuebox,Greenhouse Job Board API,2026-12-23T16:05:39Z
+Atrix AI,unknown,founding_sales_role,no,1,1,0,1,2026-05-06,Apollo; HubSpot; LinkedIn Sales Navigator; Outreach; Salesforce,unknown,https://jobs.ashbyhq.com/atrix,Ashby public job postings API,2026-12-23T16:05:35Z
+Rime Labs,unknown,founding_sales_role,no,1,1,0,3,2026-05-06,none named,unknown,https://jobs.ashbyhq.com/rime,Ashby public job postings API,2026-12-23T16:13:11Z
+Ajax,unknown,founding_sales_role,no,2,2,0,6,2026-02-27,HubSpot,unknown,https://jobs.ashbyhq.com/Ajax,Ashby public job postings API,2026-12-23T16:07:59Z
+Auctor,unknown,founding_sales_role,no,1,1,0,11,2026-02-06,HubSpot,unknown,https://jobs.ashbyhq.com/auctor,Ashby public job postings API,2026-12-23T16:05:55Z
+Turgon AI,unknown,founding_sales_role,no,1,1,0,8,2025-12-03,none named,unknown,https://jobs.lever.co/turgon-ai,Lever Postings API,2026-12-23T16:06:15Z
+Concourse,unknown,founding_sales_role,no,2,2,0,7,2025-11-15,none named,unknown,https://jobs.ashbyhq.com/concourse,Ashby public job postings API,2026-12-23T16:05:50Z
+n8n,n8n.io,sales_leader,no,30,30,27,76,2026-12-18,Apollo; Clay; Outreach; Salesforce,unknown,https://jobs.ashbyhq.com/n8n,Ashby public job postings API,2026-12-23T16:10:33Z
+Emburse,unknown,sales_leader,no,17,14,14,41,2026-12-16,Gong; LinkedIn Sales Navigator; Outreach; Salesforce; Salesloft; ZoomInfo,unknown,https://jobs.lever.co/emburse,Lever Postings API,2026-12-23T16:06:40Z
+fal,fal.ai,sales_leader,no,7,7,7,55,2026-11-04,Apollo; Gong; Outreach; Salesforce,unknown,https://jobs.ashbyhq.com/fal-ai,Ashby public job postings API,2026-12-23T16:08:57Z
+Codex,unknown,sales_leader,no,1,1,0,7,2026-06-18,none named,unknown,https://jobs.ashbyhq.com/codex,Ashby public job postings API,2026-12-23T16:10:36Z
+Fireworks,fireworks.ai,sales_development,no,24,22,15,100,2026-12-16,Apollo; Clay; Gong; HubSpot; LinkedIn Sales Navigator; Outreach; Salesforce; lemlist,unknown,https://jobs.ashbyhq.com/fireworks,Ashby public job postings API,2026-12-23T16:12:27Z
+Exa,unknown,sales_development,no,5,4,3,68,2026-12-01,Salesforce,unknown,https://jobs.ashbyhq.com/exa,Ashby public job postings API,2026-12-23T16:12:08Z
+Bobyard,unknown,sales_development,no,6,6,2,42,2026-10-22,HubSpot,unknown,https://jobs.ashbyhq.com/bobyard,Ashby public job postings API,2026-12-23T16:14:28Z
+Emergent Labs,unknown,sales_development,no,2,2,0,22,2026-09-16,Apollo; Clay; HubSpot; Instantly; LinkedIn Sales Navigator,unknown,https://job-boards.greenhouse.io/emergentlabsinc,Greenhouse Job Board API,2026-12-23T16:05:45Z
+Turnkey,unknown,sales_development,no,2,2,0,5,2026-09-14,Attio,unknown,https://job-boards.greenhouse.io/turnkeycareers,Greenhouse Job Board API,2026-12-23T16:06:04Z
+Vooma,unknown,sales_development,no,3,3,0,11,2026-07-20,Clay; HubSpot,unknown,https://jobs.ashbyhq.com/vooma,Ashby public job postings API,2026-12-23T16:08:29Z
+Arya Health,unknown,sales_development,no,3,3,0,13,2026-05-06,none named,unknown,https://jobs.ashbyhq.com/aryahealth.ai,Ashby public job postings API,2026-12-23T16:11:38Z
+lemlist,lemlist.com,account_executive,no,3,3,3,22,2026-12-22,Clay,unknown,https://jobs.ashbyhq.com/lemlist,Ashby public job postings API,2026-12-23T16:11:05Z
+Mistral,mistral.ai,account_executive,no,21,19,13,288,2026-12-17,none named,unknown,https://jobs.ashbyhq.com/mistral.ai,Ashby public job postings API,2026-12-23T16:16:08Z
+Nectir,unknown,account_executive,no,1,1,1,3,2026-12-16,none named,unknown,https://jobs.ashbyhq.com/nectir,Ashby public job postings API,2026-12-23T16:14:49Z
+Conduct,unknown,account_executive,no,3,2,2,27,2026-12-10,none named,unknown,https://jobs.ashbyhq.com/conduct,Ashby public job postings API,2026-12-23T16:14:31Z
+Nebulock,nebulock.io,account_executive,no,4,4,4,10,2026-12-10,none named,unknown,https://jobs.ashbyhq.com/nebulock,Ashby public job postings API,2026-12-23T16:08:02Z
+Nectar,unknown,account_executive,no,3,3,2,16,2026-12-05,Salesforce,unknown,https://jobs.ashbyhq.com/nectar,Ashby public job postings API,2026-12-23T16:14:41Z
+PartsBase,unknown,account_executive,no,7,3,3,14,2026-11-24,Apollo; LinkedIn Sales Navigator; ZoomInfo,unknown,https://jobs.ashbyhq.com/partsbase,Ashby public job postings API,2026-12-23T16:10:45Z
+Dutchie,dutchie.com,account_executive,no,3,3,3,7,2026-11-17,Salesforce,unknown,https://job-boards.greenhouse.io/thedutchie,Greenhouse Job Board API,2026-12-23T16:06:00Z
+Teleskope,unknown,account_executive,no,5,5,5,8,2026-11-11,none named,unknown,https://jobs.ashbyhq.com/teleskope,Ashby public job postings API,2026-12-23T16:08:04Z
+Sapio Sciences,unknown,account_executive,no,2,2,2,6,2026-11-09,none named,unknown,https://jobs.lever.co/sapiosciences,Lever Postings API,2026-12-23T16:07:09Z
+Momentic,unknown,account_executive,no,1,1,1,3,2026-10-27,none named,unknown,https://jobs.ashbyhq.com/momentic,Ashby public job postings API,2026-12-23T16:13:15Z
+SnapMagic,unknown,account_executive,no,2,2,1,7,2026-10-01,HubSpot,unknown,https://jobs.ashbyhq.com/snapmagic,Ashby public job postings API,2026-12-23T16:09:26Z
+Forma,unknown,account_executive,no,1,1,0,5,2026-09-08,none named,unknown,https://jobs.ashbyhq.com/forma,Ashby public job postings API,2026-12-23T16:09:36Z
+Agave,unknown,account_executive,no,1,1,0,6,2026-08-01,none named,unknown,https://jobs.ashbyhq.com/Agave,Ashby public job postings API,2026-12-23T16:08:43Z
+Vectara,vectara.com,account_executive,no,1,1,0,5,2026-04-14,none named,unknown,https://job-boards.greenhouse.io/vectara,Greenhouse Job Board API,2026-12-23T16:05:43Z
+Forgepoint,unknown,revops_or_gtm_engineer,no,2,2,1,10,2026-12-09,Apollo; Clay,unknown,https://jobs.ashbyhq.com/forgepoint,Ashby public job postings API,2026-12-23T16:10:59Z
+Almetra,unknown,revops_or_gtm_engineer,no,3,3,1,20,2026-11-25,Clay; HubSpot; LinkedIn Sales Navigator; lemlist,unknown,https://jobs.ashbyhq.com/almetra,Ashby public job postings API,2026-12-23T16:10:38Z
+Rillet,rillet.com,revops_or_gtm_engineer,no,5,5,1,48,2026-11-07,Gong; Salesforce,unknown,https://jobs.ashbyhq.com/rillet,Ashby public job postings API,2026-12-23T16:13:49Z
