@@ -12,7 +12,7 @@ Revora does the whole run in one place. It watches for reasons to buy, finds the
 
 First: founders and small sales teams, 1 to 20 people selling, at B2B software companies and service firms. They can try it without talking to us.
 
-Later: agencies that run outbound for clients, through agency mode in Release 2.
+Later: agencies that run outbound for clients, through agency mode in Release 4.
 
 Not for: enterprises with a sales operations team and a Salesforce administrator. They will ask for things that pull the product away from small teams.
 
@@ -26,7 +26,7 @@ The research is in `docs/research/market.md`. In short:
 
 Nobody has built the full run for the small team with a human in charge of what is sent. That is the gap Revora goes for.
 
-The founders' decision on 21 December 2026 was to build the full OS in three releases without a discovery round first. That is a bet without customer evidence, and `.rstack/bets/os-release-1.md` says so and names the date it gets judged.
+The founders' decision on 21 December 2026 was to build the full OS without a discovery round first. That is a bet without customer evidence, and `.rstack/bets/os-release-1.md` says so and names the date it gets judged.
 
 ## Principles
 
@@ -36,14 +36,16 @@ The founders' decision on 21 December 2026 was to build the full OS in three rel
 4. **Fewer, better messages.** We optimise for meetings held, never for messages sent.
 5. **Calm software.** Fast, keyboard first, nothing decorative, nothing that shouts.
 
-## Three releases
+## Six releases
 
 | Release | What it is | Target |
 |---|---|---|
-| Foundation | The monorepo, the design system, auth, tenancy, jobs, CI | 15 January 2027 |
-| Release 1 | About 80 percent of the OS: every R1 row in the product map | 30 April 2027 |
-| Release 2 | The rest: every R2 row | 30 July 2027 |
-| Release 3 | Polish only. No new features | 28 August 2027 |
+| Release 1 | Foundation, then signal to approved send to a seen reply. 22 rows | 12 March 2027 |
+| Release 2 | Reply to meeting to follow-up, billing, first outside workspaces. 22 rows | 30 April 2027 |
+| Release 3 | Pipeline, insights, platform, website, public launch. 17 rows. 75 percent of the OS is shipped | 11 June 2027 |
+| Release 4 | CRM sync, agency mode, SSO, MCP, the full admin portal. 10 rows | 16 July 2027 |
+| Release 5 | LinkedIn, full autonomy, tracking, notetaker. 10 rows. The map is complete | 20 August 2027 |
+| Release 6 | Polish only. No new features | 17 September 2027 |
 
 The dates are plans, written before any code exists. `docs/09-roadmap.md` holds the detail.
 

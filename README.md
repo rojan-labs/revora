@@ -29,6 +29,11 @@ Interface work needs the design-eng skill installed at `~/.claude/skills/design-
 
 | Release | What it is |
 |---|---|
-| 1 | About 80 percent of the OS |
-| 2 | The complete OS |
-| 3 | Polish only |
+| 1 | Foundation, then signal to approved send to a seen reply |
+| 2 | Reply to meeting to follow-up, billing, first outside workspaces |
+| 3 | Pipeline, insights, platform, website. 75 percent of the OS, public launch |
+| 4 | CRM sync, agency mode, SSO, MCP, the full admin portal |
+| 5 | LinkedIn, full autonomy, tracking, notetaker. The map is complete |
+| 6 | Polish only |
+
+The plans are in `.rstack/plans/` and the dates are in `docs/09-roadmap.md`.

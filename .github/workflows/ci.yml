@@ -29,7 +29,7 @@ jobs:
       - name: Guard hook self-test
         run: python3 .claude/hooks/test-hooks.py
 
-  # The foundation plan (.rstack/plans/foundation.md, area 1) adds the code jobs here:
+  # The foundation plan (.rstack/plans/release-1.md, foundation area) adds the code jobs here:
   # pnpm install, db:generate, pnpm check, pnpm build, pnpm size, and the integration
   # tests against MongoDB and Redis. When they land, add their names to
   # .github/rulesets/main.json and apply it again with scripts/apply-rulesets.sh.

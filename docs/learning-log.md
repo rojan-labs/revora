@@ -20,7 +20,7 @@ Enforced by: `.claude/rules/`, `.claude/allowed-deps.json`, the plans in `.rstac
 
 What we believed: start with 12 interviews and a hand-sold pilot before any code (`.rstack/attic/paid-pilot-desk.md`).
 What happened: "dont give any for interview, research and pave the plan"
-What we do now: build in three releases. The bet in `.rstack/bets/os-release-1.md` records that this has no customer evidence yet and names the date it is judged. The founders use Revora to sell Revora from week 6 of Release 1, and outside workspaces come in from week 10.
+What we do now: build in six releases, with 75 percent of the product map shipped by the end of Release 3 (restructured 2026-12-22 from three releases). The bet in `.rstack/bets/os-release-1.md` records that this has no customer evidence yet and names the date it is judged. The founders use Revora to sell Revora from the end of Release 1, and outside workspaces come in from 29 March, in Release 2.
 Enforced by: rule only.
 
 ### 2026-12-21: Prisma stays on 6.x

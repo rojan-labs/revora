@@ -17,7 +17,7 @@ Find its row in `docs/02-product-map.md` and note the release tag. Read the pers
 
 ## 2. Scope gate
 
-Check the request against `.claude/rules/product-scope.md`. If any part is on the never-build list, stop, say which line, and propose what is allowed. In Release 3, anything that adds behaviour is refused.
+Check the request against `.claude/rules/product-scope.md`. If any part is on the never-build list, stop, say which line, and propose what is allowed. In Release 6, anything that adds behaviour is refused.
 
 ## 3. Write a short spec in the reply, not a file
 

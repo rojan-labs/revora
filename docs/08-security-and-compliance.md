@@ -37,7 +37,7 @@ Facts here need a source before they go into product copy. Tagged [M] where take
 | CAN-SPAM (US) [M] | Real sender identity, a postal address in the footer setting, a working opt-out honoured at once |
 | GDPR and ePrivacy (EU, UK) [M] | Workspace records its lawful basis. First message says where the data came from on request. Objection means suppression. Country rules for cold B2B email differ, so the workspace can exclude countries |
 | CASL (Canada) [M] | Excluded by default until a workspace confirms its consent basis |
-| LinkedIn user agreement | Automation of a member's account is forbidden. Release 1 has manual LinkedIn tasks only. Release 2 needs a founder decision first |
+| LinkedIn user agreement | Automation of a member's account is forbidden. Manual LinkedIn tasks only, from Release 2. A connected account is Release 5 and needs a founder decision first |
 
 A lawyer has not reviewed this table. That is an open question.
 
@@ -53,4 +53,4 @@ A lawyer has not reviewed this table. That is an open question.
 
 ## Later
 
-SOC 2 readiness, SSO and SCIM, data residency and a public trust page are Release 2 or after.
+SOC 2 readiness, SSO and SCIM, data residency and a public trust page are Release 4 or after. SSO and SCIM are Release 4 rows.

@@ -14,7 +14,7 @@ description: Decide whether a requested feature or change is in scope for the cu
 | On the map with a later tag | Not now. Say which release. A founder can pull it forward, and something of equal size moves back |
 | Not on the map | Ask a founder. Say what job it does, for whom, and what it would displace |
 | On the never-build list | No. Say which line and offer the allowed alternative |
-| Current phase is Release 3 and it changes behaviour | No. Release 3 is polish only |
+| Current phase is Release 6 and it changes behaviour | No. Release 6 is polish only |
 
 3. Reply in three lines: the finding, the reason, the next step.
 

@@ -28,7 +28,7 @@ apps/
   app/         the product, Vite + TanStack Router + Query + tRPC client
   api/         Fastify + tRPC routers, webhooks, OAuth callbacks
   worker/      BullMQ workers and the scheduler
-  admin/       our own portal for tenants, plans and support (Release 2)
+  admin/       our own portal for tenants, plans and support (Release 4; a minimal page inside the API ships in Release 2)
 packages/
   db/          Prisma schema, the tenant-scoped client, seed
   shared/      zod schemas, permissions, error codes, constants
@@ -57,7 +57,7 @@ docs/          product, architecture and design docs
 
 `apps/api/src/platform/` holds what every module uses: `http` (Fastify set-up, webhooks), `trpc` (context, procedure types, error mapping), `auth`, `logger`, `config`. Only `platform/config` reads `process.env`.
 
-Modules for Release 1: `auth`, `orgs`, `members`, `billing`, `icp`, `signals`, `companies`, `people`, `leads`, `lists`, `mailboxes`, `sequences`, `messages`, `approvals`, `inbox`, `meetings`, `deals`, `tasks`, `activities`, `agents`, `insights`, `imports`, `notifications`, `integrations`, `audit`.
+Modules for Releases 1 to 3, each added in the release that ships its first row: `auth`, `orgs`, `members`, `billing`, `icp`, `signals`, `companies`, `people`, `leads`, `lists`, `mailboxes`, `sequences`, `messages`, `approvals`, `inbox`, `meetings`, `deals`, `tasks`, `activities`, `agents`, `insights`, `imports`, `notifications`, `integrations`, `audit`.
 
 ## Tenant isolation
 

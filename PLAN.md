@@ -6,16 +6,18 @@ Written 21 December 2026. Two founders, full time, building with AI agents. This
 
 An operating system for sales for small teams. One place that finds who is ready to buy, researches them, drafts the outreach, has a person approve it, handles replies, books meetings and tracks deals. `docs/00-vision-and-scope.md` has the reasoning, `docs/research/market.md` has the evidence.
 
-## Three releases
+## Six releases
 
-| Stage | Dates | What ships | Plan |
-|---|---|---|---|
-| Foundation | 22 Dec to 15 Jan | Monorepo, design system, auth, tenancy, jobs, CI | `.rstack/plans/foundation.md` |
-| Release 1 | 18 Jan to 30 Apr | About 80 percent of the OS | `.rstack/plans/release-1.md` |
-| Release 2 | 3 May to 30 Jul | The complete OS | `.rstack/plans/release-2.md` |
-| Release 3 | 2 Aug to 28 Aug | Polish only, no new features | `.rstack/plans/release-3.md` |
+| Release | Dates | What ships | Running total | Plan |
+|---|---|---|---|---|
+| 1 | 22 Dec to 12 Mar | Foundation, then signal to approved send to a seen reply | 27% | `.rstack/plans/release-1.md` |
+| 2 | 15 Mar to 30 Apr | Reply to meeting to follow-up, billing, first outside workspaces | 54% | `.rstack/plans/release-2.md` |
+| 3 | 3 May to 11 Jun | Pipeline, insights, platform, website. Public launch | **75%** | `.rstack/plans/release-3.md` |
+| 4 | 14 Jun to 16 Jul | CRM sync, agency mode, SSO, MCP, the full admin portal | 88% | `.rstack/plans/release-4.md` |
+| 5 | 19 Jul to 20 Aug | LinkedIn, full autonomy, tracking, notetaker | 100% | `.rstack/plans/release-5.md` |
+| 6 | 23 Aug to 17 Sep | Polish only, no new features | | `.rstack/plans/release-6.md` |
 
-`docs/02-product-map.md` tags every part of the product with its release.
+The percentages count rows of the product map: 61 of 81 by the end of Release 3. `docs/02-product-map.md` tags every part of the product with its release. Each release ends with a full end-to-end browser walk.
 
 ## The stack
 
@@ -45,9 +47,9 @@ Linear and Notion. Our own icons and illustrations as SVG. Every interface chang
 
 ## What is honest to say
 
-Nobody outside has confirmed that people want this from us. The founders chose to build first. The bet file names 28 May 2027 as the day it is judged, with 10 paying workspaces as the bar and fewer than 3 as the stop sign. The plan pulls real use forward: we sell Revora with Revora from week 6 of Release 1 and invite outside workspaces from week 10.
+Nobody outside has confirmed that people want this from us. The founders chose to build first. The bet file names 28 May 2027 as the day it is judged, with 10 paying workspaces as the bar and fewer than 3 as the stop sign. The plan pulls real use forward: we sell Revora with Revora from the end of Release 1 and invite outside workspaces from 29 March, in Release 2.
 
 ## To start
 
 1. Answer what you can in `docs/10-open-questions.md`. Defaults exist for all of them.
-2. Say "start the foundation". Work begins at area 1 of `.rstack/plans/foundation.md`.
+2. Say "start the foundation". Work begins at area 1 of `.rstack/plans/release-1.md`.

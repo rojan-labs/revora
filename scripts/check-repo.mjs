@@ -83,7 +83,7 @@ for (const file of files) {
   if (/^\.claude\/commands\/[^/]+\.md$/.test(file)) checkFrontmatter(file, text, ['description']);
 }
 
-for (const plan of ['foundation', 'release-1', 'release-2', 'release-3']) {
+for (const plan of ['release-1', 'release-2', 'release-3', 'release-4', 'release-5', 'release-6']) {
   if (!existsSync(join(ROOT, '.rstack/plans', `${plan}.md`))) problems.push(`.rstack/plans/${plan}.md is missing`);
 }
 
