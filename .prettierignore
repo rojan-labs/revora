@@ -1,0 +1,14 @@
+# Prettier formats code and config. Docs, plans and agent files are written by hand and kept as they are.
+*.md
+docs/
+.rstack/
+.claude/
+.agents/
+.github/
+.playwright-mcp/
+pnpm-lock.yaml
+node_modules/
+dist/
+.next/
+.turbo/
+coverage/

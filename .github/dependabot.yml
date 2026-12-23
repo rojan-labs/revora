@@ -11,6 +11,20 @@ updates:
     commit-message:
       prefix: ci
 
-  # The npm entry is added by the foundation plan with the first package.json:
-  # security updates only, and Prisma held below 7 because 7 has no MongoDB connector
-  # (.claude/rules/dependencies.md).
+  # Security updates only: version updates are off (limit 0), and upgrades are made by hand,
+  # one package per change (.claude/rules/dependencies.md). Prisma is held below 7 because 7
+  # has no MongoDB connector, and TypeScript below 7 for typescript-eslint.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: prisma
+        versions: ['>=7']
+      - dependency-name: '@prisma/client'
+        versions: ['>=7']
+      - dependency-name: typescript
+        versions: ['>=7']
+    commit-message:
+      prefix: deps

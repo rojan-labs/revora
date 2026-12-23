@@ -38,7 +38,7 @@
   },
   "development": {
     "turbo": "Monorepo task runner and cache",
-    "typescript": "Type checker",
+    "typescript": "Type checker. Pinned to 6.x: typescript-eslint 8 supports TypeScript below 6.1, and 7 is the native rewrite it does not support yet",
     "prisma": "Schema tooling. Pinned to 6.x with @prisma/client",
     "vite": "App build and dev server",
     "@vitejs/plugin-react": "React support in Vite",

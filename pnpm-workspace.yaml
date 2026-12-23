@@ -1,0 +1,7 @@
+packages:
+  - apps/*
+  - packages/*
+
+# pnpm 10 runs no install scripts unless the package is named here.
+# Add a name only when the package cannot work without its script, with the reason.
+onlyBuiltDependencies: []

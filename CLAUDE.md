@@ -2,9 +2,9 @@
 
 An operating system for sales. A workspace says who it sells to. Revora finds companies with a reason to buy now, researches them, drafts the outreach, and a person approves it. Replies, meetings and deals live in the same place. We send messages in other people's names and hold their mailboxes and contacts. Treat every change as if a customer's prospect and a mailbox provider will both read it.
 
-## Current phase: FOUNDATION NOT STARTED
+## Current phase: RELEASE 1, FOUNDATION IN PROGRESS
 
-The plans are written and no code exists. The founders say when to start `.rstack/plans/release-1.md`, which begins with the foundation. Build only what the current plan and the matching rows of `docs/02-product-map.md` list. Work from a later release waits for the founders.
+The founders said go on `.rstack/plans/release-1.md` on 23 December 2026. Foundation area 1 (the repository) is built. The other areas follow in the plan's order. Build only what the current plan and the matching rows of `docs/02-product-map.md` list. Work from a later release waits for the founders.
 
 Six releases. Releases 1 to 3 ship 61 of the 81 rows of the product map, which is 75 percent of the OS. Releases 4 and 5 ship the other 20 rows and complete the map. Release 6 adds no features and polishes everything. Each release ends with a full end-to-end browser walk.
 

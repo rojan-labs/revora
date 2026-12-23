@@ -29,7 +29,25 @@ jobs:
       - name: Guard hook self-test
         run: python3 .claude/hooks/test-hooks.py
 
-  # The foundation plan (.rstack/plans/release-1.md, foundation area) adds the code jobs here:
-  # pnpm install, db:generate, pnpm check, pnpm build, pnpm size, and the integration
-  # tests against MongoDB and Redis. When they land, add their names to
-  # .github/rulesets/main.json and apply it again with scripts/apply-rulesets.sh.
+  code:
+    name: Code checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: '0'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      # pnpm comes from corepack, at the version in package.json's packageManager field.
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - name: Allowlist, format, lint, type check and unit tests
+        run: pnpm check
+
+  # Later foundation areas (.rstack/plans/release-1.md) add here: db:generate, pnpm build,
+  # pnpm size, and the integration tests against MongoDB and Redis. Add each new job's name
+  # to .github/rulesets/main.json and apply it again with scripts/apply-rulesets.sh.

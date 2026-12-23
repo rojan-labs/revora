@@ -1,6 +1,6 @@
 # Plan: Release 1, "The first safe send"
 
-22 December 2026 to 12 March 2027. Foundation and the first complete run, from a signal to an approved message that leaves from a real mailbox and a reply that is seen. 22 rows of `docs/02-product-map.md`, 27 percent of the OS. Not started. A founder says go.
+22 December 2026 to 12 March 2027. Foundation and the first complete run, from a signal to an approved message that leaves from a real mailbox and a reply that is seen. 22 rows of `docs/02-product-map.md`, 27 percent of the OS. In progress: the founders said go on 23 December 2026. Area 1 is built.
 
 The riskiest parts of the product come first: sending safely, and the quality of research and drafts. Everything else waits until those two hold.
 
@@ -92,5 +92,4 @@ Filled in as it happens, with the date and the reason.
 
 ## Blocked or waiting on a founder
 
-- Go to start.
 - Open questions 2, 3, 4, 6, 9 and 10 in `docs/10-open-questions.md`. Defaults are in place.

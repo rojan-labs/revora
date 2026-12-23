@@ -42,7 +42,8 @@ function checkReferences(file, text) {
     const path = match[1];
     const hasPlaceholder = /[<*]/.test(path) || path.includes('YYYY');
     if (hasPlaceholder || !isChecked(path)) continue;
-    if (!existsSync(join(ROOT, path))) problems.push(`${file}: names \`${path}\`, which does not exist`);
+    if (!existsSync(join(ROOT, path)))
+      problems.push(`${file}: names \`${path}\`, which does not exist`);
   }
 }
 
@@ -53,7 +54,8 @@ function checkFrontmatter(file, text, required) {
     return;
   }
   for (const key of required) {
-    if (!new RegExp(`^${key}:\\s*\\S`, 'm').test(block[1])) problems.push(`${file}: frontmatter has no ${key}`);
+    if (!new RegExp(`^${key}:\\s*\\S`, 'm').test(block[1]))
+      problems.push(`${file}: frontmatter has no ${key}`);
   }
 }
 
@@ -78,17 +80,22 @@ for (const file of files) {
   if (ATTRIBUTION.test(text) && file !== 'CLAUDE.md' && file !== 'AGENTS.md') {
     problems.push(`${file}: carries AI attribution`);
   }
-  if (/^\.claude\/skills\/[^/]+\/SKILL\.md$/.test(file)) checkFrontmatter(file, text, ['name', 'description']);
-  if (/^\.claude\/agents\/[^/]+\.md$/.test(file)) checkFrontmatter(file, text, ['name', 'description', 'tools']);
+  if (/^\.claude\/skills\/[^/]+\/SKILL\.md$/.test(file))
+    checkFrontmatter(file, text, ['name', 'description']);
+  if (/^\.claude\/agents\/[^/]+\.md$/.test(file))
+    checkFrontmatter(file, text, ['name', 'description', 'tools']);
   if (/^\.claude\/commands\/[^/]+\.md$/.test(file)) checkFrontmatter(file, text, ['description']);
 }
 
 for (const plan of ['release-1', 'release-2', 'release-3', 'release-4', 'release-5', 'release-6']) {
-  if (!existsSync(join(ROOT, '.rstack/plans', `${plan}.md`))) problems.push(`.rstack/plans/${plan}.md is missing`);
+  if (!existsSync(join(ROOT, '.rstack/plans', `${plan}.md`)))
+    problems.push(`.rstack/plans/${plan}.md is missing`);
 }
 
 if (problems.length > 0) {
-  process.stderr.write(`${problems.length} problem(s):\n${problems.map((problem) => `  - ${problem}`).join('\n')}\n`);
+  process.stderr.write(
+    `${problems.length} problem(s):\n${problems.map((problem) => `  - ${problem}`).join('\n')}\n`,
+  );
   process.exit(1);
 }
 process.stdout.write(`Repository checks passed across ${files.length} files.\n`);

@@ -1,0 +1,32 @@
+{
+  "name": "revora",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.13.1",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=10 <11"
+  },
+  "scripts": {
+    "check": "pnpm check:deps && pnpm check:repo && pnpm format:check && pnpm lint && pnpm test && turbo run lint typecheck test",
+    "check:deps": "node scripts/check-deps.mjs",
+    "check:repo": "node scripts/check-repo.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "test": "vitest run --dir scripts",
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down"
+  },
+  "devDependencies": {
+    "@revora/config": "workspace:*",
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "turbo": "2.11.17",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
